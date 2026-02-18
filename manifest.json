@@ -1,0 +1,20 @@
+{
+  "name": "MF Tax Pro",
+  "short_name": "MF Tax Pro",
+  "description": "Mutual Fund Tax Calculator for Indian investors",
+  "start_url": "/mftaxpro/",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0d0d0d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "utilities"],
+  "lang": "en-IN"
+}
